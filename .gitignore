@@ -1,0 +1,8 @@
+# Claude Code local settings
+.claude/settings.local.json
+
+# Arduino build output
+build/
+*.elf
+*.hex
+*.bin
